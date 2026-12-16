@@ -4,38 +4,39 @@ A C++ based Parking Management System designed to manage vehicle parking records
 
 ## 📌 Project Overview
 
-This project provides a simple console-based parking management solution using Object-Oriented Programming (OOP) and File Handling in C++.
+The Parking Management System is a simple console-based application developed using C++. It helps manage vehicle parking operations such as vehicle entry, vehicle exit, searching vehicle records, and calculating parking fees.
 
-It allows users to park vehicles, record vehicle exits, search vehicle details, and view all parking records.
+The project demonstrates the practical implementation of Object-Oriented Programming (OOP), File Handling, input validation, and basic billing operations in C++.
 
 ## ✨ Features
 
-- Park a vehicle (Car, Bike, Bus)
-- Validate vehicle registration numbers
-- Prevent duplicate parking entries
-- Record vehicle entry and exit times
-- Calculate parking duration
-- Automatically calculate parking fees
-- Search vehicle records
-- Display all parking records
-- Store records using file handling
+- Park different types of vehicles (Car, Bike, Bus).
+- Validate vehicle registration numbers.
+- Prevent duplicate parking entries.
+- Record vehicle entry and exit times.
+- Calculate total parking duration.
+- Automatically calculate parking fees.
+- Search vehicle parking records.
+- Display all parking records.
+- Store vehicle records using file handling.
 
 ## 🛠️ Technologies Used
 
-- **Language:** C++
+- **Programming Language:** C++
 - **IDE:** Dev-C++
 - **Concepts:** Object-Oriented Programming (OOP)
 - **File Handling:** Text File Operations
+- **Libraries:** iostream, fstream, ctime, cmath, cctype, cstdio
 
 ## 💰 Parking Rates
 
-| Vehicle Type | Rate Per Hour |
+| Vehicle Type | Parking Rate |
 |---|---:|
-| Bike | Rs. 10 |
-| Car | Rs. 20 |
-| Bus | Rs. 30 |
+| Bike | Rs. 10/hour |
+| Car | Rs. 20/hour |
+| Bus | Rs. 30/hour |
 
-*Parking charges are calculated based on the number of hours, rounding up partial hours.*
+**Note:** Parking charges are calculated by rounding up partial hours.
 
 ## 📋 Main Menu
 
@@ -45,24 +46,54 @@ It allows users to park vehicles, record vehicle exits, search vehicle details, 
 4. Show All Records
 5. Exit
 
+## 📸 Project Screenshots
+
+### 1. Picture 1
+![Picture 1](screenshots/Picture1.png)
+
+### 2. Picture 2
+![Picture 2](screenshots/Picture2.png)
+
+### 3. Picture 3
+![Picture 3](screenshots/Picture3.png)
+
+### 4. Picture 4
+![Picture 4](screenshots/Picture4.png)
+
+### 5. Picture 5
+![Picture 5](screenshots/Picture5.png)
+
 ## ▶️ How to Run
 
 1. Download or clone this repository.
-2. Open Dev-C++.
-3. Open the C++ source file.
-4. Compile and run the program.
-5. Select an option from the main menu.
+2. Open Dev-C++ IDE.
+3. Open `PARKING MANAGMENT SYSTEM.cpp`.
+4. Compile the program.
+5. Run the application.
+6. Select an option from the main menu.
 
 ## 📂 File Handling
 
-The program uses `parking.txt` to store vehicle parking records.
+The application uses a text file named `parking.txt` to store vehicle parking records.
 
 The file is automatically created when the first vehicle is parked.
 
+It stores:
+- Vehicle Number
+- Vehicle Type
+- Entry Time
+- Exit Time
+
 ## 🎯 Project Objective
 
-To develop a simple parking management application that demonstrates C++ programming, OOP concepts, file handling, input validation, and basic billing operations.
+The main objective of this project is to develop a simple parking management application that demonstrates C++ programming concepts, OOP, file handling, input validation, and automatic fee calculation.
 
 ## 👩‍💻 Author
 
 **Sawalin Pradhan**
+
+GitHub: [sawalinpradhan](https://github.com/sawalinpradhan)
+
+---
+
+⭐ If you find this project useful, feel free to star the repository!
